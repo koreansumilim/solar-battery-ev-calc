@@ -1,0 +1,17 @@
+{
+  "name": "전비나침반 — 2027 전기차 보조금·충전비 vs 유류비 계산기",
+  "short_name": "전비나침반",
+  "description": "2026~2027 전기차 국고보조금·지자체 보조금과 충전요금(완속·급속), 전비(km/kWh)와 내연기관 연비(km/L)·유가를 넣어 1년/3년/5년 총 유지비, 월 절약액, 차값 차액 손익분기 연수를 계산해요.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF9F4",
+  "theme_color": "#EEF9F4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
